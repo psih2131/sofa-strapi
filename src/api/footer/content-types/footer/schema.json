@@ -1,0 +1,36 @@
+{
+  "kind": "singleType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "footer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "footer_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "footer_phone_item": {
+      "type": "component",
+      "component": "shared.phone-item",
+      "repeatable": true
+    },
+    "email": {
+      "type": "email"
+    },
+    "website_link": {
+      "type": "string"
+    },
+    "info_text": {
+      "type": "text"
+    }
+  }
+}

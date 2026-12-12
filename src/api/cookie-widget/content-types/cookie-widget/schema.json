@@ -1,0 +1,21 @@
+{
+  "kind": "singleType",
+  "collectionName": "cookie_widgets",
+  "info": {
+    "singularName": "cookie-widget",
+    "pluralName": "cookie-widgets",
+    "displayName": "cookie_widget"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "richtext"
+    }
+  }
+}

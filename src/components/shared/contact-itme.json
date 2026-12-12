@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_contact_itmes",
+  "info": {
+    "displayName": "contact_itme"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "svg_code_icon": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

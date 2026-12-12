@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_offices_lists",
+  "info": {
+    "displayName": "offices_list"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

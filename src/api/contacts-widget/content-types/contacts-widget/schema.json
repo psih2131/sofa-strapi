@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "contacts_widgets",
+  "info": {
+    "singularName": "contacts-widget",
+    "pluralName": "contacts-widgets",
+    "displayName": "contacts_widget"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "contact_item": {
+      "type": "component",
+      "component": "shared.contact-itme",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_phone_items",
+  "info": {
+    "displayName": "phone_item"
+  },
+  "options": {},
+  "attributes": {
+    "phone_value": {
+      "type": "string"
+    },
+    "phone_link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

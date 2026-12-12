@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "sections": {
+    "collectionTypes": {
+      "groups": [
+        {
+          "parent": null,
+          "name": "forms",
+          "id": "grp_028f030f3c384514b44eea00",
+          "children": [
+            {
+              "uid": "api::order.order",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::request.request",
+              "type": "contentType"
+            }
+          ]
+        }
+      ]
+    },
+    "singleTypes": {
+      "groups": [
+        {
+          "parent": null,
+          "name": "components",
+          "id": "grp_86d2e911635342c8a4360027",
+          "children": [
+            {
+              "uid": "api::contacts-widget.contacts-widget",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::footer.footer",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::cookie-widget.cookie-widget",
+              "type": "contentType"
+            }
+          ]
+        },
+        {
+          "parent": null,
+          "name": "single-pages",
+          "id": "grp_9e3391960e6d4686984c7398",
+          "children": [
+            {
+              "uid": "api::where-buy.where-buy",
+              "type": "contentType"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

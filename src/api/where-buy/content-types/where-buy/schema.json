@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "where_buys",
+  "info": {
+    "singularName": "where-buy",
+    "pluralName": "where-buys",
+    "displayName": "where_buy"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "offices_list": {
+      "type": "component",
+      "component": "shared.offices-list",
+      "repeatable": true
+    }
+  }
+}
