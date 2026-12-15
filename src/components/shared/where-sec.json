@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_shared_where_secs",
+  "info": {
+    "displayName": "where_sec"
+  },
+  "options": {},
+  "attributes": {
+    "VK_link": {
+      "type": "string"
+    },
+    "Instagram_link": {
+      "type": "string"
+    },
+    "VK_img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "instagram_img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

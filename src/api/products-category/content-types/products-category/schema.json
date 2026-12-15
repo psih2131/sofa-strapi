@@ -43,6 +43,11 @@
       "allowedTypes": [
         "images"
       ]
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }

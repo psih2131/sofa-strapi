@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_sale_secs",
+  "info": {
+    "displayName": "sale_sec"
+  },
+  "options": {},
+  "attributes": {
+    "products_sale": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product"
+    }
+  },
+  "config": {}
+}

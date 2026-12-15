@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_form_secs",
+  "info": {
+    "displayName": "form_sec"
+  },
+  "options": {},
+  "attributes": {
+    "background_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_category_secs",
+  "info": {
+    "displayName": "category_sec"
+  },
+  "options": {},
+  "attributes": {
+    "products_categories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::products-category.products-category"
+    }
+  },
+  "config": {}
+}

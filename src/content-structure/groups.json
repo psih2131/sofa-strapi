@@ -49,6 +49,14 @@
             {
               "uid": "api::where-buy.where-buy",
               "type": "contentType"
+            },
+            {
+              "uid": "api::home.home",
+              "type": "contentType"
+            },
+            {
+              "uid": "api::about.about",
+              "type": "contentType"
             }
           ]
         }

@@ -480,6 +480,38 @@ export interface AdminUser extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiAboutAbout extends Struct.SingleTypeSchema {
+  collectionName: 'abouts';
+  info: {
+    displayName: 'about';
+    pluralName: 'abouts';
+    singularName: 'about';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    cursive_text: Schema.Attribute.Text;
+    down_image: Schema.Attribute.Media<'images'>;
+    down_subtitle: Schema.Attribute.String;
+    down_title: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<'oneToMany', 'api::about.about'> &
+      Schema.Attribute.Private;
+    numbers: Schema.Attribute.Component<'shared.hero-info-number', true>;
+    publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo', false>;
+    text: Schema.Attribute.RichText;
+    title: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiContactsWidgetContactsWidget
   extends Struct.SingleTypeSchema {
   collectionName: 'contacts_widgets';
@@ -558,6 +590,7 @@ export interface ApiDocDoc extends Struct.CollectionTypeSchema {
     nav_title: Schema.Attribute.String;
     page_title: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo', false>;
     slug: Schema.Attribute.UID<'page_title'>;
     text_content: Schema.Attribute.RichText;
     updatedAt: Schema.Attribute.DateTime;
@@ -595,6 +628,46 @@ export interface ApiFooterFooter extends Struct.SingleTypeSchema {
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     website_link: Schema.Attribute.String;
+  };
+}
+
+export interface ApiHomeHome extends Struct.SingleTypeSchema {
+  collectionName: 'homes';
+  info: {
+    displayName: 'home';
+    pluralName: 'homes';
+    singularName: 'home';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    about_sec: Schema.Attribute.Component<'shared.about-sec', false>;
+    category_sec: Schema.Attribute.Component<'shared.category-sec', false>;
+    choice_sec: Schema.Attribute.Component<'shared.choice-sec', false>;
+    colab_sec: Schema.Attribute.Component<'shared.colab-sec', false>;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    form_sec: Schema.Attribute.Component<'shared.form-sec', false>;
+    hero_info_number: Schema.Attribute.Component<
+      'shared.hero-info-number',
+      true
+    >;
+    hero_slider: Schema.Attribute.Component<'shared.hero-slide', true>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<'oneToMany', 'api::home.home'> &
+      Schema.Attribute.Private;
+    ozon_sec: Schema.Attribute.Component<'shared.ozon-sec', false>;
+    partners_sec: Schema.Attribute.Component<'shared.partners-item', true>;
+    production_sec: Schema.Attribute.Component<'shared.production-sec', false>;
+    publishedAt: Schema.Attribute.DateTime;
+    sale_sec: Schema.Attribute.Component<'shared.sale-sec', false>;
+    Seo: Schema.Attribute.Component<'shared.seo', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    where_sec: Schema.Attribute.Component<'shared.where-sec', false>;
   };
 }
 
@@ -639,9 +712,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
-    article: Schema.Attribute.Integer &
-      Schema.Attribute.Required &
-      Schema.Attribute.Unique;
+    article: Schema.Attribute.String;
     characteristic_item: Schema.Attribute.Component<
       'shared.characteristic-item',
       true
@@ -650,7 +721,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    current_price_rub: Schema.Attribute.Integer & Schema.Attribute.Required;
+    current_price_rub: Schema.Attribute.Integer;
     description: Schema.Attribute.RichText;
     gallery_photo: Schema.Attribute.Media<'images', true>;
     in_stock: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
@@ -671,6 +742,7 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
       'manyToMany',
       'api::product.product'
     >;
+    Seo: Schema.Attribute.Component<'shared.seo', false>;
     slug: Schema.Attribute.UID<'title'> & Schema.Attribute.Required;
     small_image_for_cart: Schema.Attribute.Media<'images'>;
     title: Schema.Attribute.String & Schema.Attribute.Required;
@@ -706,6 +778,7 @@ export interface ApiProductsCategoryProductsCategory
     order: Schema.Attribute.Integer;
     products: Schema.Attribute.Relation<'manyToMany', 'api::product.product'>;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo', false>;
     slug: Schema.Attribute.UID<'title'> & Schema.Attribute.Required;
     title: Schema.Attribute.String &
       Schema.Attribute.Required &
@@ -769,6 +842,7 @@ export interface ApiWhereBuyWhereBuy extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     offices_list: Schema.Attribute.Component<'shared.offices-list', true>;
     publishedAt: Schema.Attribute.DateTime;
+    Seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1310,10 +1384,12 @@ declare module '@strapi/strapi' {
       'admin::transfer-token': AdminTransferToken;
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
+      'api::about.about': ApiAboutAbout;
       'api::contacts-widget.contacts-widget': ApiContactsWidgetContactsWidget;
       'api::cookie-widget.cookie-widget': ApiCookieWidgetCookieWidget;
       'api::doc.doc': ApiDocDoc;
       'api::footer.footer': ApiFooterFooter;
+      'api::home.home': ApiHomeHome;
       'api::order.order': ApiOrderOrder;
       'api::product.product': ApiProductProduct;
       'api::products-category.products-category': ApiProductsCategoryProductsCategory;

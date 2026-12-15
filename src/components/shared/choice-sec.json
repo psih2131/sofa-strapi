@@ -1,0 +1,55 @@
+{
+  "collectionName": "components_shared_choice_secs",
+  "info": {
+    "displayName": "choice_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title_1": {
+      "type": "string"
+    },
+    "title_2": {
+      "type": "string"
+    },
+    "titile_3": {
+      "type": "string"
+    },
+    "title_4": {
+      "type": "string"
+    },
+    "text_1": {
+      "type": "text"
+    },
+    "text_2": {
+      "type": "text"
+    },
+    "text_3": {
+      "type": "string"
+    },
+    "text_4": {
+      "type": "string"
+    },
+    "img_1": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "img_2": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "img_3": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

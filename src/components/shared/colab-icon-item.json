@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_colab_icon_items",
+  "info": {
+    "displayName": "colab_icon_item"
+  },
+  "options": {},
+  "attributes": {
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_shared_colab_secs",
+  "info": {
+    "displayName": "colab_sec"
+  },
+  "options": {},
+  "attributes": {
+    "title_sec": {
+      "type": "string"
+    },
+    "text": {
+      "type": "richtext"
+    },
+    "button_link": {
+      "type": "string"
+    },
+    "section_link": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "colab_icon_item": {
+      "type": "component",
+      "component": "shared.colab-icon-item",
+      "repeatable": true
+    },
+    "product_colabs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product"
+    }
+  },
+  "config": {}
+}

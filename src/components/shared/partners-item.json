@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_partners_items",
+  "info": {
+    "displayName": "partners_item"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

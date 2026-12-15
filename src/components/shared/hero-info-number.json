@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_hero_info_numbers",
+  "info": {
+    "displayName": "hero_info_number"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

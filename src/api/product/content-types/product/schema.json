@@ -21,9 +21,7 @@
       "required": true
     },
     "article": {
-      "type": "integer",
-      "required": true,
-      "unique": true
+      "type": "string"
     },
     "in_stock": {
       "type": "boolean",
@@ -31,7 +29,7 @@
     },
     "current_price_rub": {
       "type": "integer",
-      "required": true
+      "required": false
     },
     "old_price_rub": {
       "type": "integer"
@@ -80,6 +78,11 @@
       "relation": "manyToMany",
       "target": "api::products-category.products-category",
       "mappedBy": "products"
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }

@@ -23,6 +23,11 @@
     },
     "text_content": {
       "type": "richtext"
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }

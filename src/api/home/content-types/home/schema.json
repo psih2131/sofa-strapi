@@ -1,0 +1,80 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero_slider": {
+      "type": "component",
+      "component": "shared.hero-slide",
+      "repeatable": true
+    },
+    "hero_info_number": {
+      "type": "component",
+      "component": "shared.hero-info-number",
+      "repeatable": true
+    },
+    "about_sec": {
+      "type": "component",
+      "component": "shared.about-sec",
+      "repeatable": false
+    },
+    "category_sec": {
+      "type": "component",
+      "component": "shared.category-sec",
+      "repeatable": false
+    },
+    "choice_sec": {
+      "type": "component",
+      "component": "shared.choice-sec",
+      "repeatable": false
+    },
+    "sale_sec": {
+      "type": "component",
+      "component": "shared.sale-sec",
+      "repeatable": false
+    },
+    "ozon_sec": {
+      "type": "component",
+      "component": "shared.ozon-sec",
+      "repeatable": false
+    },
+    "colab_sec": {
+      "type": "component",
+      "component": "shared.colab-sec",
+      "repeatable": false
+    },
+    "production_sec": {
+      "type": "component",
+      "component": "shared.production-sec",
+      "repeatable": false
+    },
+    "where_sec": {
+      "type": "component",
+      "component": "shared.where-sec",
+      "repeatable": false
+    },
+    "form_sec": {
+      "type": "component",
+      "component": "shared.form-sec",
+      "repeatable": false
+    },
+    "partners_sec": {
+      "type": "component",
+      "component": "shared.partners-item",
+      "repeatable": true
+    },
+    "Seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}
